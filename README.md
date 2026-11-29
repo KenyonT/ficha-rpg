@@ -2,7 +2,7 @@
 
 Aplicação para criar, ver, editar e excluir fichas de personagem de RPG (Desafio 02).
 
-**Link publicado:** (https://github.com/KenyonT/ficha-rpg)
+**Link publicado:** (https://ficha-rpg-seven-rho.vercel.app/)
 
 ## Como rodar
 
