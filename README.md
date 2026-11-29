@@ -1,32 +1,41 @@
-# React + TypeScript + Vite
+# Fichas de RPG
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicação para criar, ver, editar e excluir fichas de personagem de RPG (Desafio 02).
 
-Currently, two official plugins are available:
+**Link publicado:** (https://github.com/KenyonT/ficha-rpg)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Como rodar
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Testes
+
+```bash
+npm test
+```
+
+Os testes ficam em `src/regras.test.ts` e cobrem: ficha válida, atributo fora do intervalo e soma acima de 10 pontos.
+
+## Tecnologias
+
+- React + TypeScript
+- Vite
+- Vitest
+
+## Persistência
+
+As fichas são salvas no `localStorage` do navegador (chave `fichas-rpg`), então continuam lá depois de recarregar a página.
+
+## Organização
+
+- `src/types.ts`: tipos da ficha
+- `src/regras.ts`: regras de validação (separadas da interface)
+- `src/storage.ts`: leitura e gravação no localStorage
+- `src/components/`: telas (lista, formulário, ver ficha)
+
+## Bônus
+
+- Exportar PDF: o botão abre a impressão do navegador; escolha "Salvar como PDF".
