@@ -1,0 +1,303 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  background: #2b2118;
+  color: #f1e6d0;
+}
+
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+}
+
+.cabecalho {
+  padding: 8px 0 16px;
+  border-bottom: 2px solid #8a6d3b;
+  margin-bottom: 24px;
+}
+
+.logo {
+  background: none;
+  border: none;
+  color: #e0b85c;
+  font-family: inherit;
+  font-size: 1.6rem;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0;
+}
+
+.mensagem {
+  background: #3e5a2f;
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+
+.btn {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: 2px solid #e0b85c;
+  background: transparent;
+  color: #e0b85c;
+  cursor: pointer;
+}
+
+.btn-principal {
+  background: #e0b85c;
+  color: #2b2118;
+  font-weight: bold;
+}
+
+.btn-perigo {
+  border-color: #ff8a7a;
+  color: #ff8a7a;
+}
+
+.link {
+  background: none;
+  border: none;
+  color: #e0b85c;
+  font-family: inherit;
+  font-size: 1rem;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 16px;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #ffd76e;
+  outline-offset: 2px;
+}
+
+.botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.topo-lista {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.topo-lista h1 {
+  margin: 0;
+}
+
+.lista {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.item {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #8a6d3b;
+  background: #3a2c20;
+  color: inherit;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.item:hover {
+  border-color: #e0b85c;
+}
+
+.item strong {
+  font-size: 1.2rem;
+  color: #e0b85c;
+}
+
+.vazio {
+  text-align: center;
+  padding: 40px 10px;
+}
+
+.editor {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.campo {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 2px solid #8a6d3b;
+  background: #fdf6e8;
+  color: #2b2118;
+}
+
+input[aria-invalid='true'] {
+  border-color: #ff8a7a;
+}
+
+fieldset {
+  border: 1px solid #8a6d3b;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+legend {
+  font-weight: bold;
+  padding: 0 6px;
+}
+
+.atributos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 14px;
+}
+
+.saldo {
+  font-size: 1.1rem;
+}
+
+.saldo strong {
+  font-size: 1.5rem;
+  color: #e0b85c;
+}
+
+.saldo-negativo strong {
+  color: #ff8a7a;
+}
+
+.erro {
+  color: #ff8a7a;
+  margin: 4px 0 0;
+  font-size: 0.95rem;
+}
+
+.erro-geral {
+  margin-top: 12px;
+}
+
+fieldset > .erro {
+  margin-bottom: 12px;
+}
+
+.cartao {
+  background: #fdf6e8;
+  color: #2b2118;
+  border: 3px double #8a6d3b;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.cartao h3 {
+  font-size: 1.6rem;
+  margin-bottom: 4px;
+  word-break: break-word;
+}
+
+.cartao .classe {
+  margin-top: 0;
+  font-style: italic;
+  color: #6b5236;
+}
+
+.cartao dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 0;
+}
+
+.cartao dl div {
+  border: 1px solid #c9b48a;
+  border-radius: 6px;
+  padding: 8px;
+  text-align: center;
+}
+
+.cartao dt {
+  font-size: 0.9rem;
+}
+
+.cartao dd {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.ver {
+  max-width: 480px;
+}
+
+.confirmar {
+  margin-top: 16px;
+  padding: 14px;
+  border: 2px solid #ff8a7a;
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.confirmar p {
+  width: 100%;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .editor {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+
+  .cabecalho,
+  .mensagem,
+  .nao-imprimir {
+    display: none;
+  }
+
+  .cartao {
+    border-color: black;
+  }
+}
